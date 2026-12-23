@@ -285,3 +285,4 @@ public class Etablissement {
         }
     }
 }
+//La classe Etablissement peut rechercher un client avec son nom et son numéro de téléphone
