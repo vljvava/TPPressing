@@ -39,3 +39,4 @@ public class PrestationExpress extends Prestation {
         return getCategorie() + " : " + repassage;
     }
 }
+//La classe PrestationExpress admet une phase de repassage du vêtement
