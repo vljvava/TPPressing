@@ -39,3 +39,4 @@ public class PrestationIntensive extends PrestationStandard {
         return getCategorie() + " : " + typeTache;
     }
 }
+//La classe PrestationIntensive est une sous classe de la classe PrestationStandard
