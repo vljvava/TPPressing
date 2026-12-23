@@ -69,3 +69,4 @@ public class Client {
         return tel;
     }
 }
+//Ceci est la classe Client
