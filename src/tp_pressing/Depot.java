@@ -67,3 +67,4 @@ public class Depot {
         return prest;
     }
 }
+//La classe depot permet de classer tous les clients suivant un ordre précis
